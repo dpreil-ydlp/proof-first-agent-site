@@ -303,6 +303,55 @@ h3 {
   line-height: 1.6;
 }
 
+.sample-page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(42px, 6vw, 78px) clamp(20px, 5vw, 72px);
+}
+
+.sample-header {
+  margin-bottom: 32px;
+}
+
+.sample-header p,
+.sample-section p,
+.sample-section li {
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.sample-section {
+  margin: 22px 0;
+  padding: clamp(22px, 4vw, 34px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.sample-section h2 {
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.sample-section h3 {
+  margin-top: 24px;
+}
+
+.sample-section pre {
+  overflow-x: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f4f6f8;
+  color: #17202a;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.sample-section code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
 @media (max-width: 880px) {
   .topbar {
     align-items: flex-start;
